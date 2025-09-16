@@ -1,0 +1,15 @@
+[package]
+name = "College-Application-Verifier"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x5a29ca6007b9abe2aa113bc7bd34954a57b16a6a508138eb5c0a8f73dd76d000"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
